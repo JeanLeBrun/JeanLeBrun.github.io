@@ -3,6 +3,7 @@ plugins:
   - jekyll-remote-theme
   - jekyll-feed
   - jekyll-sitemap
+  - jekyll-include-cache
 
 title: SCOM Field Notes
 description: "SCOM and more: know-how, tips and developments from the field"
