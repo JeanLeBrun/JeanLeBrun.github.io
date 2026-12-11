@@ -1,0 +1,39 @@
+# SCOM field-notes blog — draft prepared 2026-12-09 for Jean (GitHub: JeanLeBrun)
+# To publish: create a public repo named JeanLeBrun.github.io and push these files.
+# GitHub Pages then serves the site free at https://JeanLeBrun.github.io
+remote_theme: mmistakes/minimal-mistakes
+# Minimal Mistakes is the theme RamblingCookieMonster landed on for his
+# GitHub Pages blog ("Moving to GitHub Pages!"):
+# https://ramblingcookiemonster.github.io/GitHub-Pages/
+plugins:
+  - jekyll-remote-theme
+  - jekyll-feed
+  - jekyll-sitemap
+
+title: SCOM Field Notes
+description: "SCOM and more: know-how, tips and developments from the field"
+url: https://JeanLeBrun.github.io
+author:
+  name: Jean LeBrun
+  github: JeanLeBrun
+
+# Minimal Mistakes skin: pick one of air, aqua, contrast, dark, dirt,
+# neon, mint, plum, sunrise, sunshine. "air" is closest to the clean
+# RamblingCookieMonster look.
+minimal_mistakes_skin: air
+
+markdown: kramdown
+highlighter: rouge
+# Code highlighting matters for PowerShell/SCOM snippets; rouge is built in.
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: single
+      author_profile: true
+      read_time: true
+      comments: false
+      share: true
+      related: true
